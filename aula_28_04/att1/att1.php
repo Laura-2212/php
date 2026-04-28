@@ -26,7 +26,7 @@ echo "A subtração do numero " . $numero1 . " e do numero " .  $numero2 . " é 
 echo "O resultado da soma é > 40? <br>";
 echo "Para Sim = 1 para vazio = Não <br>";
 echo $maiorQue;
-// Pergunta se o resultado da soma é mior que 40 e a resposta
+// Pergunta se o resultado da soma é maior que 40 e a resposta
 
 ?>
 </body>

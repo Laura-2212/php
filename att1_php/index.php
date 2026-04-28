@@ -8,7 +8,7 @@
 <body>
     <?php
         echo "<h1>Seja bem-vindo a nossa empressa</h1>";
-    //    Esse é um echo usando h1 para titulo da pagina
+        // Esse é um echo usando h1 para titulo da pagina
         echo "<h2>Venha conhecer nosso produtos</h2>";
         // usando o h2 para subtitulo
         echo "Aqui na <strong>empressa</strong> presamos o conforto do nosso cliente";
